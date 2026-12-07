@@ -11,7 +11,7 @@ services:
       - "3306:3306"
     volumes:
       - workbase_mysql:/var/lib/mysql
-      - ./sql/contact_submissions.sql:/docker-entrypoint-initdb.d/001-init.sql:ro
+      - ./sql/database.sql:/docker-entrypoint-initdb.d/001-database.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p$${MYSQL_ROOT_PASSWORD} --silent"]
       interval: 5s

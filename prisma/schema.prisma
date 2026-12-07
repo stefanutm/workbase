@@ -114,7 +114,7 @@ model Project {
   name        String
   description String    @default("")
   status      String    @default("ACTIVE")
-  color       String    @default("#fa5a32")
+  color       String    @default("#3f7f55")
   createdAt   DateTime  @default(now())
   updatedAt   DateTime  @updatedAt
   workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
