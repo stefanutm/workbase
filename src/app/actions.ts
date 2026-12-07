@@ -6,7 +6,7 @@ import { createHash, randomBytes } from "node:crypto";
 import { z } from "zod";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { requireMembership, requireRole } from "@/lib/tenant";
+import { requireRole } from "@/lib/tenant";
 
 const workspaceSchema = z.object({ name: z.string().trim().min(2).max(60) });
 export async function createWorkspace(formData: FormData) {
@@ -82,7 +82,7 @@ export async function deleteProject(formData: FormData) {
 }
 export async function createInvitation(formData: FormData): Promise<{ url?: string; error?: string }> {
   const workspaceId = String(formData.get("workspaceId") || "");
-  const { membership, session } = await requireRole(workspaceId, ["OWNER","ADMIN"]);
+  const { session } = await requireRole(workspaceId, ["OWNER","ADMIN"]);
   const parsed = z.object({ email: z.string().email(), role: z.enum(["MANAGER","MEMBER","GUEST"]) }).safeParse({
     email: String(formData.get("email") || "").toLowerCase().trim(),
     role: String(formData.get("role") || "MEMBER"),
