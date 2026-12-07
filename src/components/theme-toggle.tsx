@@ -1,0 +1,3 @@
+"use client";
+import { useEffect, useRef } from "react";
+export function ThemeToggle(){const buttonRef=useRef<HTMLButtonElement>(null);useEffect(()=>{const theme=localStorage.getItem("workbase-theme")||"light";document.documentElement.dataset.theme=theme;if(buttonRef.current)buttonRef.current.textContent=theme==="dark"?"☼":"◐"},[]);function toggle(){const next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;localStorage.setItem("workbase-theme",next);if(buttonRef.current)buttonRef.current.textContent=next==="dark"?"☼":"◐"}return <button ref={buttonRef} className="theme-toggle" type="button" aria-label="Toggle light and dark theme" onClick={toggle}>◐</button>}

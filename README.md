@@ -65,4 +65,3 @@ Vezi [CONTRIBUTING.md](CONTRIBUTING.md) pentru convenții și [SECURITY.md](SECU
 ## Licență
 
 Workbase este distribuit sub licența MIT. Vezi [LICENSE](LICENSE).
-

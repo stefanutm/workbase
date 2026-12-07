@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explorează demo-ul frontend Workbase fără să-ți creezi un cont.">
+  <title>Demo — Workbase</title>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/demo.css">
+  <script defer src="js/site.js"></script>
+  <script defer src="js/demo.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="wordmark" href="index.html"><span class="logo">W.</span>Workbase</a><nav class="menu"><a href="index.html">Acasă</a><a href="features.html">Funcționalități</a><a href="about.html">Despre Workbase</a></nav><div class="header-actions"><button class="theme-toggle" data-theme-switch aria-label="Schimbă tema">◐</button></div></header>
+  <main class="demo-shell">
+    <aside class="demo-sidebar"><a class="wordmark" href="index.html"><span class="logo">W.</span>Workbase</a><p class="demo-workspace">◈　 Northstar Studio</p><p class="demo-label">SPAȚIUL TĂU</p><a class="selected" href="#overview">▦　 Prezentare generală</a><a href="#projects">▤　 Proiecte</a><a href="#board">☷　 Taskuri</a><a href="index.html">↗　 Pagina Workbase</a><p class="demo-label demo-hint">Demo fără cont · datele rămân în acest browser</p></aside>
+    <section class="demo-content" id="overview">
+      <div class="demo-heading"><div><p class="eyebrow">LUNI, 09:41 — WORKSPACE-UL TĂU</p><h1>Bună, Alex <span>✳</span></h1><p>Un loc clar pentru ce urmează.</p></div><a class="button button-dark" href="#add-task">＋ Task nou</a></div>
+      <div class="demo-metrics"><article><small>PROIECTE ACTIVE</small><strong>03</strong><span>În echipă</span></article><article><small>TASKURI DESCHISE</small><strong id="open-count">04</strong><span>Gata de început</span></article><article><small>FINALIZATE</small><strong id="done-count">02</strong><span>Săptămâna aceasta</span></article></div>
+      <section class="demo-projects" id="projects"><div class="demo-section-title"><div><p class="eyebrow">01 / PROIECTE</p><h2>Proiecte active</h2></div><span>Toate ↗</span></div><article><b>✳　 Reîmprospătare website</b><span>4 taskuri · 2 membri</span><i><em style="width:58%"></em></i></article><article><b>✳　 Direcție de brand</b><span>6 taskuri · 3 membri</span><i><em style="width:35%"></em></i></article></section>
+      <section class="demo-board" id="board"><div class="demo-section-title"><div><p class="eyebrow">02 / FLUXUL DE LUCRU</p><h2>Taskuri</h2></div></div><form id="add-task" class="demo-add"><label class="sr-only" for="task-title">Task nou</label><input id="task-title" name="title" required minlength="2" maxlength="120" placeholder="Adaugă un task nou…"><button class="button button-dark">Adaugă</button></form><div class="demo-columns"><section data-status="todo"><h3>De făcut <span>02</span></h3><div class="demo-tasks"></div></section><section data-status="progress"><h3>În lucru <span>01</span></h3><div class="demo-tasks"></div></section><section data-status="done"><h3>Finalizat <span>01</span></h3><div class="demo-tasks"></div></section></div></section>
+    </section>
+  </main>
+</body>
+</html>

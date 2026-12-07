@@ -30,9 +30,10 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# local env files
-.env*.local
+# local environment and secrets
 .env
+.env.*
+!.env.example
 
 # vercel
 .vercel
@@ -40,9 +41,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# cache
-.cache
-.eslintcache
-.turbo
-.swc
