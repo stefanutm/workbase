@@ -15,7 +15,7 @@
   "dependencies": {
     "@better-auth/core": "1.6.35",
     "@better-auth/prisma-adapter": "1.6.35",
-    "@prisma/client": "^6.19.3",
+    "@prisma/client": "^7.10.1",
     "better-auth": "1.6.35",
     "lucide-react": "^1.88.0",
     "next": "16.5.1",
